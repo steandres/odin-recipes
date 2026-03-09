@@ -24,3 +24,16 @@ By completing this project, I will have demonstrated the ability to:
 - Create and link multiple HTML pages together
 - Organize files and folders in a clean project structure
 - Use Git for version control and write meaningful commit messages
+
+## Image Credits
+
+The images used in this project were sourced from [Unsplash](https://unsplash.com).
+
+- **Lasagna**  
+  Photo by **Emanuel Ekström** on Unsplash  
+  [View Image](https://images.unsplash.com/photo-1709429790175-b02bb1b19207)
+
+- **Sausage Pasta**  
+  Photo by **Fatemeh Rz** on Unsplash  
+  [Photographer Profile](https://unsplash.com/@dino_trexx)  
+  [View Image](https://unsplash.com/photos/iXzStLbERMk)
